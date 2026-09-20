@@ -10,7 +10,7 @@
   <a href="https://abdenourbouaziz.app">
     <img src="https://img.shields.io/badge/Portfolio-abdenourbouaziz.app-111827?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
-  <a href="https://github.com/abdenourbouaziz-ensia">
+  <a href="https://github.com/abdenourbouaziz">
     <img src="https://img.shields.io/badge/GitHub-AbdenourBouaziz-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
@@ -67,11 +67,7 @@ I'm interested in building software, exploring artificial intelligence, and turn
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 </p>
-
 ### 🛠️ Tools
 
 <p>
@@ -86,12 +82,6 @@ I'm interested in building software, exploring artificial intelligence, and turn
 
 ## 🚀 Featured Projects
 
-### 🛒 DZ Market
-
-An Algerian-focused shopping platform designed to provide a modern local e-commerce experience.
-
-**Tech:** React • TypeScript • Vite • Tailwind CSS
-
 ### 🌐 Personal Portfolio
 
 My personal developer portfolio showcasing my projects, skills and journey in AI and software development.
@@ -100,11 +90,6 @@ My personal developer portfolio showcasing my projects, skills and journey in AI
 
 🔗 [Visit my portfolio](https://abdenourbouaziz.app)
 
-### 🏫 Dormitory & Restaurant Management System
-
-A software project focused on managing student dormitory and restaurant operations.
-
-**Tech:** C++ / OOP
 
 ---
 
