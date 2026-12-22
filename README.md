@@ -7,8 +7,8 @@
 </h3>
 
 <p align="center">
-  <a href="https://abdenourbouaziz.app">
-    <img src="https://img.shields.io/badge/Portfolio-abdenourbouaziz.app-111827?style=for-the-badge&logo=vercel&logoColor=white" />
+  <a href="https://abdenourbouaziz.me">
+    <img src="https://img.shields.io/badge/Portfolio-abdenourbouaziz.me-111827?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://github.com/abdenourbouaziz">
     <img src="https://img.shields.io/badge/GitHub-AbdenourBouaziz-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -86,7 +86,7 @@ My personal developer portfolio showcasing my projects, skills and journey in AI
 
 **Tech:** React • TypeScript • Vite • Tailwind CSS • shadcn/ui
 
-🔗 [Visit my portfolio](https://abdenourbouaziz.app)
+🔗 [Visit my portfolio](https://abdenourbouaziz.me)
 
 
 ---
