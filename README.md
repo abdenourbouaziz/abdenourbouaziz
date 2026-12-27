@@ -97,6 +97,15 @@ I'm **Abdenour Bouaziz**, an Artificial Intelligence student at **ENSIA** (Natio
 
 ---
 
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/contrib-grid-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/contrib-grid-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-grid-dark.svg">
+  <img src="assets/contrib-grid-light.svg" width="100%" alt="Custom GitHub contribution-calendar artwork spelling ABDENOUR in multi-level green and lime squares (visual signature, not actual contribution data)">
+</picture>
+
+<br>
+
 <a href="https://abdenourbouaziz.me">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/closing-dark.svg">
