@@ -118,7 +118,7 @@ My personal developer portfolio showcasing my projects, skills and journey in AI
   <a href="https://abdenourbouaziz.me">
     <img src="https://img.shields.io/badge/Portfolio-Visit-58A6FF?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
-  <a href="https://github.com/abdenourbouaziz-ensia">
+  <a href="https://github.com/abdenourbouaziz">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
