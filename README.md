@@ -1,128 +1,105 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Abdenour%20Bouaziz&fontSize=42&fontAlignY=35&animation=twinkling" />
-</p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/signature-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/signature-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
+  <img src="assets/signature-light.svg" width="100%" alt="Abdenour Bouaziz — Artificial Intelligence Student at ENSIA, Algeria">
+</picture>
 
-<h3 align="center">
-  AI Student • Developer • Builder
-</h3>
+# Building AI systems, developer tools, and focused web software.
 
-<p align="center">
-  <a href="https://abdenourbouaziz.me">
-    <img src="https://img.shields.io/badge/Portfolio-abdenourbouaziz.me-111827?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://github.com/abdenourbouaziz">
-    <img src="https://img.shields.io/badge/GitHub-AbdenourBouaziz-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com/?lines=Artificial+Intelligence+Student;Software+Developer;AI+%26+Web+Developer;Always+Learning+%26+Building&font=Fira+Code&center=true&width=500&height=45&color=58A6FF&vCenter=true&pause=1000&size=22" />
-  </a>
-</p>
-
----
-
-## 👋 About Me
-
-I'm **Abdenour Bouaziz**, an Artificial Intelligence student at **ENSIA (National Higher School of Artificial Intelligence)** in Algeria.
-
-I'm interested in building software, exploring artificial intelligence, and turning ideas into useful products.
-
-* 🎓 AI student at **ENSIA**
-* 🤖 Interested in **Artificial Intelligence & Machine Learning**
-* 💻 Learning and building with **C/C++, Python, JavaScript & TypeScript**
-* 🌐 Building modern web applications with **React, Vite, Next.js & Tailwind CSS**
-* 🧠 Exploring **AI agents, APIs and developer tools**
-* 🚀 Currently building projects and expanding my portfolio
-* 🌱 Always learning something new
-
----
-
-## 🧰 Tech Stack
-
-### 👨‍💻 Languages
+I'm **Abdenour Bouaziz**, an Artificial Intelligence student at **ENSIA** (National Higher School of Artificial Intelligence) in Algeria. I focus on turning ideas into clean, resilient software across developer tooling, modern web interfaces, and AI engineering.
 
 <p>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
-
-### ⚛️ Web Development
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
-</p>
-
-### 🤖 AI & Data
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-</p>
-### 🛠️ Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <a href="https://abdenourbouaziz.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" height="36" alt="Visit Portfolio at abdenourbouaziz.me"></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/abdenour-bouaziz-a0754b377/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="36" alt="Connect on LinkedIn"></picture></a>&nbsp;
+  <a href="mailto:abdenour.bouaziz@ensia.edu.dz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" height="36" alt="Email abdenour.bouaziz@ensia.edu.dz"></picture></a>
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## Featured Product
 
-### 🌐 Personal Portfolio
+<a href="https://github.com/abdenourbouaziz/abdenourbouaziz-cli">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/project-cli-dark.svg">
+    <img src="assets/project-cli-light.svg" width="100%" alt="abdenourbouaziz-cli — Personal developer CLI built with TypeScript, Node.js, and Commander.js showing the Terminal Noir home interface">
+  </picture>
+</a>
 
-My personal developer portfolio showcasing my projects, skills and journey in AI and software development.
+### `abdenourbouaziz-cli` — Personal Developer CLI
 
-**Tech:** React • TypeScript • Vite • Tailwind CSS • shadcn/ui
+**Problem:** Developer portfolios live almost exclusively in browsers, leaving engineers who live in the terminal without a fast, scriptable way to inspect a profile, project catalog, or live GitHub telemetry.
 
-🔗 [Visit my portfolio](https://abdenourbouaziz.me)
+**What it does:** A TypeScript CLI designed in a *Terminal Noir* system with live GitHub REST API integration (profile overview, repositories, language breakdown, and live rendering of this profile README), a 5-minute file cache with graceful offline stale-cache fallback, interactive keyboard navigation via `@clack/prompts`, and deterministic `--json`, `--plain`, and `--no-color` modes for piping and CI environments. *(v1.0.0 source with cross-platform CI on Ubuntu, Windows, and macOS; prepared for npm publication, not yet published to the registry.)*
 
+**Contribution:** Solo author — architecture, CLI command suite, GitHub REST client & cache layer, terminal UI, Vitest test suite, and CI workflow.
 
----
+**Stack:** `TypeScript` · `Node.js >= 20` · `pnpm` · `Commander.js` · `@clack/prompts` · `tsup` · `Vitest`
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=abdenourbouaziz-ensia&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdenourbouaziz-ensia&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdenourbouaziz-ensia&theme=tokyonight&hide_border=true" />
-</p>
+→ [**GitHub Repository**](https://github.com/abdenourbouaziz/abdenourbouaziz-cli)
 
 ---
 
-## 📈 Contribution Activity
+## Selected Projects
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdenourbouaziz-ensia&theme=tokyo-night&hide_border=true" />
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://abdenourbouaziz.me">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/project-portfolio-dark.svg">
+          <img src="assets/project-portfolio-light.svg" width="100%" alt="Personal Portfolio Website at abdenourbouaziz.me — dark editorial interface with lime accents">
+        </picture>
+      </a>
+      <br><br>
+      <strong>Personal Portfolio Website</strong> <code>Live · In Progress</code>
+      <br><br>
+      <strong>Problem:</strong> Standard resume links rarely convey design sensibility, interactive engineering, or ongoing academic work in one place.
+      <br><br>
+      <strong>What it does:</strong> A dark, minimal web portfolio showcasing my academic journey at ENSIA, technical explorations, and project concepts through interactive WebGL visuals, a 3D perspective project carousel, and scroll-driven storytelling.
+      <br><br>
+      <strong>Contribution:</strong> Solo author — design system, motion choreography, frontend engineering, and deployment.
+      <br><br>
+      <strong>Stack:</strong> <code>React</code> · <code>TypeScript</code> · <code>Vite</code> · <code>Motion</code> · <code>CSS</code>
+      <br><br>
+      → <a href="https://abdenourbouaziz.me"><strong>Live Site</strong></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/abdenourbouaziz/typely">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/project-typely-dark.svg">
+          <img src="assets/project-typely-light.svg" width="100%" alt="Typely — Offline-first typing speed and practice web app supporting English, French, and Arabic">
+        </picture>
+      </a>
+      <br><br>
+      <strong>Typely</strong> <code>Open Source</code>
+      <br><br>
+      <strong>Problem:</strong> Most typing practice tools require accounts, internet connectivity, or single-language setups with no easy way to practice custom texts privately.
+      <br><br>
+      <strong>What it does:</strong> A lightweight, dependency-free, offline-first typing speed and accuracy web app supporting English, French, and Arabic—with time and word modes, custom text snippets and <code>.txt</code> import, shareable text links, <code>localStorage</code> session history with charts and CSV export, and simulated bot/ghost racing.
+      <br><br>
+      <strong>Contribution:</strong> Solo author — typing engine, multilingual text datasets, history analytics, competition mode, and UI.
+      <br><br>
+      <strong>Stack:</strong> <code>JavaScript</code> · <code>HTML</code> · <code>CSS</code> · <code>localStorage</code>
+      <br><br>
+      → <a href="https://github.com/abdenourbouaziz/typely"><strong>GitHub Repository</strong></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🤝 Connect With Me
+## Technical Stack
 
-<p align="center">
-  <a href="https://abdenourbouaziz.me">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-58A6FF?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="https://github.com/abdenourbouaziz">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+- **Languages:** Python, TypeScript, JavaScript, C, C++, HTML, CSS
+- **Frameworks & Web:** React, Vite, Node.js, Tailwind CSS
+- **CLI & Tooling:** Commander.js, Vitest, pnpm, Git, GitHub Actions, Linux
 
-<p align="center">
-  <i>Building. Learning. Experimenting. 🚀</i>
-</p>
+---
+
+<a href="https://abdenourbouaziz.me">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/closing-dark.svg">
+    <img src="assets/closing-light.svg" width="100%" alt="Abdenour Bouaziz — ENSIA, Algeria — abdenourbouaziz.me">
+  </picture>
+</a>
